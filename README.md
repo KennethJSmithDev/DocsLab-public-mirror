@@ -1,6 +1,6 @@
 # Doc's Lab
 
-A public mirror of selected prototypes from Kenneth J. Smith's documentation-first lab. Start with [Azure staging](https://kind-bush-04a42f20f.6.azurestaticapps.net/): open the portfolio and explore the diagnostics and logs. No clone or setup is needed for that route.
+A public mirror of selected prototypes from Kenneth J. Smith's documentation-first lab. Start with [Old Site](https://kind-bush-04a42f20f.6.azurestaticapps.net/): open the portfolio and explore the diagnostics and logs. No clone or setup is needed for that route.
 
 ## What is included
 
